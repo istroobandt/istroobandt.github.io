@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="nl-NL" data-theme="default">
+<html lang="en" data-theme="default">
   <head>
     <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
@@ -10,7 +10,7 @@
 
 <meta
   name="description"
-  content="Op 18 november 2025 woonde ik de sessie .NET 10 Demystified bij, georganiseerd op de Howest-campus in Brugge. Het was een eenmalige avondsessie van..."
+  content="A tech talk exploring the key features and practical applications of .NET 10, covering improvements in C#, runtime updates, and cloud-native support."
 />
 <meta
   name="keywords"
@@ -26,17 +26,16 @@
   name="robots"
   content="index, follow"
 />
-<link rel="canonical" href="https://istroobandt.github.io/nl/posts/.net-10-demystified/" />
+<link rel="canonical" href="https://istroobandt.github.io/posts/demystified/" />
 
 
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 <link rel="manifest" href="/site.webmanifest" />
-<meta property="og:url" content="https://istroobandt.github.io/nl/posts/.net-10-demystified/">
+<meta property="og:url" content="https://istroobandt.github.io/posts/demystified/">
 	<meta property="og:site_name" content="Inez Stroobandt Portfolio">
 	<meta property="og:title" content=".NET 10 Demystified">
-	<meta property="og:description" content="Op 18 november 2025 woonde ik de sessie .NET 10 Demystified bij, georganiseerd op de Howest-campus in Brugge. Het was een eenmalige avondsessie van twee uur, bedoeld voor developers en studenten die wilden begrijpen wat de nieuwste versie van het .NET-platform nu eigenlijk verandert en wat dat in de praktijk betekent.
-De spreker was Kevin DeRudder, een bekende naam in de Belgische .NET-community. Hij is fullstack webdeveloper met een focus op ASP.NET en werkt als trainer en coach. Daarnaast is hij een van de organisatoren achter Techorama, een van de grootste developerconferenties van België en Nederland. Hij spreekt ook regelmatig op internationale conferenties zoals NDC. Je merkt snel dat hij niet alleen veel technische kennis heeft, maar ook goed weet hoe hij die helder moet uitleggen.">
-	<meta property="og:locale" content="nl_NL">
+	<meta property="og:description" content="A tech talk exploring the key features and practical applications of .NET 10, covering improvements in C#, runtime updates, and cloud-native support.">
+	<meta property="og:locale" content="en">
 	<meta property="og:type" content="article">
 		<meta property="article:section" content="posts">
 		<meta property="article:published_time" content="2025-11-18T00:00:00+00:00">
@@ -49,16 +48,14 @@ De spreker was Kevin DeRudder, een bekende naam in de Belgische .NET-community. 
 	<meta name="twitter:card" content="summary_large_image">
 	<meta name="twitter:image" content="https://istroobandt.github.io/images/og-default.avif">
 	<meta name="twitter:title" content=".NET 10 Demystified">
-	<meta name="twitter:description" content="Op 18 november 2025 woonde ik de sessie .NET 10 Demystified bij, georganiseerd op de Howest-campus in Brugge. Het was een eenmalige avondsessie van twee uur, bedoeld voor developers en studenten die wilden begrijpen wat de nieuwste versie van het .NET-platform nu eigenlijk verandert en wat dat in de praktijk betekent.
-De spreker was Kevin DeRudder, een bekende naam in de Belgische .NET-community. Hij is fullstack webdeveloper met een focus op ASP.NET en werkt als trainer en coach. Daarnaast is hij een van de organisatoren achter Techorama, een van de grootste developerconferenties van België en Nederland. Hij spreekt ook regelmatig op internationale conferenties zoals NDC. Je merkt snel dat hij niet alleen veel technische kennis heeft, maar ook goed weet hoe hij die helder moet uitleggen.">
+	<meta name="twitter:description" content="A tech talk exploring the key features and practical applications of .NET 10, covering improvements in C#, runtime updates, and cloud-native support.">
 
 
 	<meta itemprop="name" content=".NET 10 Demystified">
-	<meta itemprop="description" content="Op 18 november 2025 woonde ik de sessie .NET 10 Demystified bij, georganiseerd op de Howest-campus in Brugge. Het was een eenmalige avondsessie van twee uur, bedoeld voor developers en studenten die wilden begrijpen wat de nieuwste versie van het .NET-platform nu eigenlijk verandert en wat dat in de praktijk betekent.
-De spreker was Kevin DeRudder, een bekende naam in de Belgische .NET-community. Hij is fullstack webdeveloper met een focus op ASP.NET en werkt als trainer en coach. Daarnaast is hij een van de organisatoren achter Techorama, een van de grootste developerconferenties van België en Nederland. Hij spreekt ook regelmatig op internationale conferenties zoals NDC. Je merkt snel dat hij niet alleen veel technische kennis heeft, maar ook goed weet hoe hij die helder moet uitleggen.">
+	<meta itemprop="description" content="A tech talk exploring the key features and practical applications of .NET 10, covering improvements in C#, runtime updates, and cloud-native support.">
 	<meta itemprop="datePublished" content="2025-11-18T00:00:00+00:00">
 	<meta itemprop="dateModified" content="2025-11-18T00:00:00+00:00">
-	<meta itemprop="wordCount" content="295">
+	<meta itemprop="wordCount" content="308">
 	<meta itemprop="image" content="https://istroobandt.github.io/images/og-default.avif">
 	<meta itemprop="keywords" content=".NET 10,Tech&amp;Meet">
 
@@ -66,7 +63,7 @@ De spreker was Kevin DeRudder, een bekende naam in de Belgische .NET-community. 
 
 
 
-<script id="search-config" type="application/json">"{\"searchIndexURL\":\"/nl/index.json\"}"</script>
+<script id="search-config" type="application/json">"{\"searchIndexURL\":\"/index.json\"}"</script>
 
 
 
@@ -200,7 +197,7 @@ De spreker was Kevin DeRudder, een bekende naam in de Belgische .NET-community. 
         
           <a
             href="
-              /nl/
+              /
             "
             class="flex h-10 w-10 items-center justify-center overflow-hidden rounded-full transition-transform duration-200 hover:scale-105"
             aria-label="Inez Stroobandt Portfolio"
@@ -229,18 +226,18 @@ De spreker was Kevin DeRudder, een bekende naam in de Belgische .NET-community. 
             
               
               <a
-                href="/nl/posts/"
+                href="/posts/"
                 class="nav-link 
                   text-muted-foreground hover:text-primary hover:bg-primary/10
                  focus:ring-primary/20 relative flex items-center gap-2 rounded-lg px-4 py-2 text-sm font-medium transition-all duration-300 ease-out hover:-translate-y-0.5 hover:scale-105 focus:ring-2 focus:outline-none"
               >
                 
-                  <svg class="h-5 w-5" aria-label="Berichten" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <svg class="h-5 w-5" aria-label="Posts" fill="none" stroke="currentColor" viewBox="0 0 24 24">
   <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 20H5a2 2 0 01-2-2V6a2 2 0 012-2h10a2 2 0 012 2v1m2 13a2 2 0 01-2-2V7m2 13a2 2 0 002-2V9a2 2 0 00-2-2h-2m-4-3H9M7 16h6M7 8h6v4H7V8z" />
 </svg>
 
                 
-                <span>Berichten</span>
+                <span>Posts</span>
               </a>
             
           
@@ -254,17 +251,17 @@ De spreker was Kevin DeRudder, een bekende naam in de Belgische .NET-community. 
             
               
               <a
-                href="/nl/projects/"
+                href="/projects/"
                 class="nav-link 
                   text-muted-foreground hover:text-primary hover:bg-primary/10
                  focus:ring-primary/20 relative flex items-center gap-2 rounded-lg px-4 py-2 text-sm font-medium transition-all duration-300 ease-out hover:-translate-y-0.5 hover:scale-105 focus:ring-2 focus:outline-none"
               >
                 
-                  <svg class="h-5 w-5" aria-label="Projecten" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><circle cx="12" cy="6" r="1" fill="currentColor"/><path fill="currentColor" d="M6 17h12v2H6zm4-5.17l2.792 2.794l3.932-3.935L18 12V8h-4l1.31 1.275l-2.519 2.519L10 9l-4 4l1.414 1.414z"/><path fill="currentColor" d="M19 3h-3.298a5 5 0 0 0-.32-.425l-.01-.012a4.43 4.43 0 0 0-2.89-1.518a2.6 2.6 0 0 0-.964 0a4.43 4.43 0 0 0-2.89 1.518l-.01.012a5 5 0 0 0-.32.424V3H5a3.003 3.003 0 0 0-3 3v14a3.003 3.003 0 0 0 3 3h14a3.003 3.003 0 0 0 3-3V6a3.003 3.003 0 0 0-3-3m1 17a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h4.55a2.5 2.5 0 0 1 4.9 0H19a1 1 0 0 1 1 1Z"/></svg>
+                  <svg class="h-5 w-5" aria-label="Projects" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><circle cx="12" cy="6" r="1" fill="currentColor"/><path fill="currentColor" d="M6 17h12v2H6zm4-5.17l2.792 2.794l3.932-3.935L18 12V8h-4l1.31 1.275l-2.519 2.519L10 9l-4 4l1.414 1.414z"/><path fill="currentColor" d="M19 3h-3.298a5 5 0 0 0-.32-.425l-.01-.012a4.43 4.43 0 0 0-2.89-1.518a2.6 2.6 0 0 0-.964 0a4.43 4.43 0 0 0-2.89 1.518l-.01.012a5 5 0 0 0-.32.424V3H5a3.003 3.003 0 0 0-3 3v14a3.003 3.003 0 0 0 3 3h14a3.003 3.003 0 0 0 3-3V6a3.003 3.003 0 0 0-3-3m1 17a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h4.55a2.5 2.5 0 0 1 4.9 0H19a1 1 0 0 1 1 1Z"/></svg>
 
 
                 
-                <span>Projecten</span>
+                <span>Projects</span>
               </a>
             
           
@@ -277,25 +274,25 @@ De spreker was Kevin DeRudder, een bekende naam in de Belgische .NET-community. 
               <div class="relative">
                 <button
                   class="nav-link nav-submenu-toggle text-muted-foreground hover:text-primary hover:bg-primary/10 focus:ring-primary/20 relative flex items-center gap-2 rounded-lg px-4 py-2 text-sm font-medium transition-all duration-300 ease-out hover:-translate-y-0.5 hover:scale-105 focus:ring-2 focus:outline-none"
-                  data-submenu-id="meer"
+                  data-submenu-id="more"
                   aria-expanded="false"
                   aria-haspopup="true"
                 >
                   
-                    <svg class="h-5 w-5" aria-label="Meer" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <svg class="h-5 w-5" aria-label="More" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
   <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 2l3.09 6.26L22 9l-5.91.74L12 16l-4.09-6.26L2 9l5.91-.74L12 2z" />
 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2 17l10 5 10-5" />
 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2 12l10 5 10-5" />
 </svg>
                   
-                  <span>Meer</span>
+                  <span>More</span>
                   <svg class="h-4 w-4 submenu-chevron transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
   <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
 </svg>
                 </button>
                 <div
                   class="nav-submenu border-border bg-popover/95 absolute top-full left-0 z-50 mt-2 hidden min-w-44 space-y-1.5 rounded-xl border p-1.5 shadow-lg backdrop-blur-sm"
-                  data-submenu-id="meer"
+                  data-submenu-id="more"
                   role="menu"
                 >
                   
@@ -307,7 +304,7 @@ De spreker was Kevin DeRudder, een bekende naam in de Belgische .NET-community. 
                     
                     
                     <a
-                      href="/nl/about/"
+                      href="/about/"
                       class="nav-link 
                         text-muted-foreground hover:text-primary hover:bg-primary/10
                        focus:ring-primary/20 flex items-center gap-2 rounded-lg px-2 py-2 text-sm leading-snug transition-colors duration-200 focus:ring-2 focus:outline-none"
@@ -315,12 +312,12 @@ De spreker was Kevin DeRudder, een bekende naam in de Belgische .NET-community. 
                       
                     >
                       
-                        <svg class="h-4 w-4" aria-label="Over mij" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <svg class="h-4 w-4" aria-label="About" fill="none" stroke="currentColor" viewBox="0 0 24 24">
   <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" />
 </svg>
 
                       
-                      <span>Over mij</span>
+                      <span>About</span>
                     </a>
                   
                     
@@ -331,7 +328,7 @@ De spreker was Kevin DeRudder, een bekende naam in de Belgische .NET-community. 
                     
                     
                     <a
-                      href="/nl/media/"
+                      href="/media/"
                       class="nav-link 
                         text-muted-foreground hover:text-primary hover:bg-primary/10
                        focus:ring-primary/20 flex items-center gap-2 rounded-lg px-2 py-2 text-sm leading-snug transition-colors duration-200 focus:ring-2 focus:outline-none"
@@ -375,7 +372,7 @@ De spreker was Kevin DeRudder, een bekende naam in de Belgische .NET-community. 
       
         role="menu" aria-labelledby="language-toggle"
       
-    ><a href="/posts/.net-10-demystified/" class="text-accent-foreground hover:bg-accent hover:text-accent-foreground focus:bg-accent focus:text-accent-foreground flex w-full items-center rounded-md px-4 py-2 text-sm transition-all duration-200 ease-out focus:outline-none" role="menuitem"><span class="font-medium">English</span></a><a href="/nl/posts/.net-10-demystified/" class="text-accent-foreground hover:bg-accent hover:text-accent-foreground focus:bg-accent focus:text-accent-foreground flex w-full items-center rounded-md px-4 py-2 text-sm transition-all duration-200 ease-out focus:outline-none" role="menuitem" aria-current="true"><span class="font-medium">Nederlands</span></a></div>
+    ><a href="/posts/demystified/" class="text-accent-foreground hover:bg-accent hover:text-accent-foreground focus:bg-accent focus:text-accent-foreground flex w-full items-center rounded-md px-4 py-2 text-sm transition-all duration-200 ease-out focus:outline-none" role="menuitem" aria-current="true"><span class="font-medium">English</span></a><a href="/nl/posts/demystified/" class="text-accent-foreground hover:bg-accent hover:text-accent-foreground focus:bg-accent focus:text-accent-foreground flex w-full items-center rounded-md px-4 py-2 text-sm transition-all duration-200 ease-out focus:outline-none" role="menuitem"><span class="font-medium">Nederlands</span></a></div>
   </div>
 
 
@@ -465,7 +462,7 @@ De spreker was Kevin DeRudder, een bekende naam in de Belgische .NET-community. 
       
         role="menu" aria-labelledby="language-toggle"
       
-    ><a href="/posts/.net-10-demystified/" class="text-accent-foreground hover:bg-accent hover:text-accent-foreground focus:bg-accent focus:text-accent-foreground flex w-full items-center rounded-md px-4 py-2 text-sm transition-all duration-200 ease-out focus:outline-none" role="menuitem"><span class="font-medium">English</span></a><a href="/nl/posts/.net-10-demystified/" class="text-accent-foreground hover:bg-accent hover:text-accent-foreground focus:bg-accent focus:text-accent-foreground flex w-full items-center rounded-md px-4 py-2 text-sm transition-all duration-200 ease-out focus:outline-none" role="menuitem" aria-current="true"><span class="font-medium">Nederlands</span></a></div>
+    ><a href="/posts/demystified/" class="text-accent-foreground hover:bg-accent hover:text-accent-foreground focus:bg-accent focus:text-accent-foreground flex w-full items-center rounded-md px-4 py-2 text-sm transition-all duration-200 ease-out focus:outline-none" role="menuitem" aria-current="true"><span class="font-medium">English</span></a><a href="/nl/posts/demystified/" class="text-accent-foreground hover:bg-accent hover:text-accent-foreground focus:bg-accent focus:text-accent-foreground flex w-full items-center rounded-md px-4 py-2 text-sm transition-all duration-200 ease-out focus:outline-none" role="menuitem"><span class="font-medium">Nederlands</span></a></div>
   </div>
 
 
@@ -542,7 +539,7 @@ De spreker was Kevin DeRudder, een bekende naam in de Belgische .NET-community. 
         
           
           <a
-            href="/nl/posts/"
+            href="/posts/"
             class="nav-panel-link 
               text-muted-foreground hover:text-primary hover:bg-primary/10
              focus:ring-primary/20 flex items-center gap-3 rounded-lg px-4 py-3 text-sm font-medium transition-all duration-200 ease-out focus:ring-2 focus:outline-none"
@@ -550,12 +547,12 @@ De spreker was Kevin DeRudder, een bekende naam in de Belgische .NET-community. 
             
           >
             
-              <svg class="h-5 w-5" aria-label="Berichten" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <svg class="h-5 w-5" aria-label="Posts" fill="none" stroke="currentColor" viewBox="0 0 24 24">
   <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 20H5a2 2 0 01-2-2V6a2 2 0 012-2h10a2 2 0 012 2v1m2 13a2 2 0 01-2-2V7m2 13a2 2 0 002-2V9a2 2 0 00-2-2h-2m-4-3H9M7 16h6M7 8h6v4H7V8z" />
 </svg>
 
             
-            <span>Berichten</span>
+            <span>Posts</span>
           </a>
         
       
@@ -569,7 +566,7 @@ De spreker was Kevin DeRudder, een bekende naam in de Belgische .NET-community. 
         
           
           <a
-            href="/nl/projects/"
+            href="/projects/"
             class="nav-panel-link 
               text-muted-foreground hover:text-primary hover:bg-primary/10
              focus:ring-primary/20 flex items-center gap-3 rounded-lg px-4 py-3 text-sm font-medium transition-all duration-200 ease-out focus:ring-2 focus:outline-none"
@@ -577,11 +574,11 @@ De spreker was Kevin DeRudder, een bekende naam in de Belgische .NET-community. 
             
           >
             
-              <svg class="h-5 w-5" aria-label="Projecten" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><circle cx="12" cy="6" r="1" fill="currentColor"/><path fill="currentColor" d="M6 17h12v2H6zm4-5.17l2.792 2.794l3.932-3.935L18 12V8h-4l1.31 1.275l-2.519 2.519L10 9l-4 4l1.414 1.414z"/><path fill="currentColor" d="M19 3h-3.298a5 5 0 0 0-.32-.425l-.01-.012a4.43 4.43 0 0 0-2.89-1.518a2.6 2.6 0 0 0-.964 0a4.43 4.43 0 0 0-2.89 1.518l-.01.012a5 5 0 0 0-.32.424V3H5a3.003 3.003 0 0 0-3 3v14a3.003 3.003 0 0 0 3 3h14a3.003 3.003 0 0 0 3-3V6a3.003 3.003 0 0 0-3-3m1 17a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h4.55a2.5 2.5 0 0 1 4.9 0H19a1 1 0 0 1 1 1Z"/></svg>
+              <svg class="h-5 w-5" aria-label="Projects" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><circle cx="12" cy="6" r="1" fill="currentColor"/><path fill="currentColor" d="M6 17h12v2H6zm4-5.17l2.792 2.794l3.932-3.935L18 12V8h-4l1.31 1.275l-2.519 2.519L10 9l-4 4l1.414 1.414z"/><path fill="currentColor" d="M19 3h-3.298a5 5 0 0 0-.32-.425l-.01-.012a4.43 4.43 0 0 0-2.89-1.518a2.6 2.6 0 0 0-.964 0a4.43 4.43 0 0 0-2.89 1.518l-.01.012a5 5 0 0 0-.32.424V3H5a3.003 3.003 0 0 0-3 3v14a3.003 3.003 0 0 0 3 3h14a3.003 3.003 0 0 0 3-3V6a3.003 3.003 0 0 0-3-3m1 17a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h4.55a2.5 2.5 0 0 1 4.9 0H19a1 1 0 0 1 1 1Z"/></svg>
 
 
             
-            <span>Projecten</span>
+            <span>Projects</span>
           </a>
         
       
@@ -594,27 +591,27 @@ De spreker was Kevin DeRudder, een bekende naam in de Belgische .NET-community. 
           <div class="nav-accordion-group">
             <button
               class="nav-accordion-toggle text-muted-foreground hover:text-primary hover:bg-primary/10 focus:ring-primary/20 flex w-full items-center gap-3 rounded-lg px-4 py-3 text-sm font-medium transition-all duration-200 ease-out focus:ring-2 focus:outline-none"
-              data-accordion-id="meer"
+              data-accordion-id="more"
               aria-expanded="false"
-              aria-controls="accordion-meer"
+              aria-controls="accordion-more"
             >
               
-                <svg class="h-5 w-5" aria-label="Meer" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <svg class="h-5 w-5" aria-label="More" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
   <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 2l3.09 6.26L22 9l-5.91.74L12 16l-4.09-6.26L2 9l5.91-.74L12 2z" />
 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2 17l10 5 10-5" />
 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2 12l10 5 10-5" />
 </svg>
               
-              <span class="flex-1 text-left">Meer</span>
+              <span class="flex-1 text-left">More</span>
               <svg class="h-4 w-4 accordion-chevron transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
   <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
 </svg>
             </button>
             
             <div
-              id="accordion-meer"
+              id="accordion-more"
               class="nav-accordion-panel grid grid-rows-[0fr] transition-[grid-template-rows] duration-300 ease-out"
-              data-accordion-id="meer"
+              data-accordion-id="more"
               aria-hidden="true"
             >
               <div class="overflow-hidden">
@@ -628,7 +625,7 @@ De spreker was Kevin DeRudder, een bekende naam in de Belgische .NET-community. 
                     
                     
                     <a
-                      href="/nl/about/"
+                      href="/about/"
                       class="nav-panel-link 
                         text-muted-foreground hover:text-primary hover:bg-primary/10
                        focus:ring-primary/20 flex items-center gap-3 rounded-md px-3 py-2.5 text-sm transition-all duration-200 ease-out focus:ring-2 focus:outline-none"
@@ -636,12 +633,12 @@ De spreker was Kevin DeRudder, een bekende naam in de Belgische .NET-community. 
                       
                     >
                       
-                        <svg class="h-4 w-4" aria-label="Over mij" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <svg class="h-4 w-4" aria-label="About" fill="none" stroke="currentColor" viewBox="0 0 24 24">
   <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" />
 </svg>
 
                       
-                      <span>Over mij</span>
+                      <span>About</span>
                     </a>
                   
                     
@@ -652,7 +649,7 @@ De spreker was Kevin DeRudder, een bekende naam in de Belgische .NET-community. 
                     
                     
                     <a
-                      href="/nl/media/"
+                      href="/media/"
                       class="nav-panel-link 
                         text-muted-foreground hover:text-primary hover:bg-primary/10
                        focus:ring-primary/20 flex items-center gap-3 rounded-md px-3 py-2.5 text-sm transition-all duration-200 ease-out focus:ring-2 focus:outline-none"
@@ -692,14 +689,14 @@ De spreker was Kevin DeRudder, een bekende naam in de Belgische .NET-community. 
           
           <li class="shrink-0">
             <a
-              href="/nl/"
+              href="/"
               class="text-muted-foreground hover:text-primary hover:bg-primary/10 flex items-center gap-1 rounded-lg px-1 py-0.5 transition-all duration-200 ease-out hover:-translate-y-0.5 hover:scale-[1.02] md:py-1.5"
             >
               <svg class="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
   <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m3 12 2-2m0 0 7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6" />
 </svg>
 
-              <span class="max-w-16 truncate md:max-w-none">Startpagina</span>
+              <span class="max-w-16 truncate md:max-w-none">Home</span>
             </a>
           </li>
         
@@ -713,13 +710,13 @@ De spreker was Kevin DeRudder, een bekende naam in de Belgische .NET-community. 
 </svg>
             </span>
             <a
-              href="/nl/posts/"
+              href="/posts/"
               class="text-muted-foreground hover:text-primary hover:bg-primary/10 flex shrink-0 items-center gap-1 rounded-lg px-1 py-0.5 transition-all duration-200 ease-out hover:-translate-y-0.5 hover:scale-[1.02] md:px-3 md:py-1.5"
             >
               <svg class="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
   <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 7v10a2 2 0 002 2h14a2 2 0 002-2V9a2 2 0 00-2-2h-6l-2-2H5a2 2 0 00-2 2z" />
 </svg>
-              <span class="max-w-16 truncate md:max-w-none">Berichten</span>
+              <span class="max-w-16 truncate md:max-w-none">Posts</span>
             </a>
           </li>
         
@@ -747,7 +744,7 @@ De spreker was Kevin DeRudder, een bekende naam in de Belgische .NET-community. 
         
   <div class="mb-8 overflow-hidden rounded-2xl">
         <img
-          src="/posts/.net-10-demystified/demystified.jpg"
+          src="/posts/demystified/demystified.jpg"
           alt=".NET 10 Demystified"
           class="aspect-video max-h-[50vh] w-full object-cover md:max-h-[60vh]"
           loading="eager"
@@ -787,7 +784,7 @@ De spreker was Kevin DeRudder, een bekende naam in de Belgische .NET-community. 
 </svg>
 
               <time datetime="2025-11-18">
-                18 november 2025
+                November 18, 2025
               </time>
             </div>
 
@@ -809,7 +806,7 @@ De spreker was Kevin DeRudder, een bekende naam in de Belgische .NET-community. 
   <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h7" />
 </svg>
 
-              <span>295 words</span>
+              <span>308 words</span>
             </div>
             
           </div>
@@ -828,11 +825,11 @@ De spreker was Kevin DeRudder, een bekende naam in de Belgische .NET-community. 
                   <span class="text-muted-foreground text-sm font-medium">
                     Tags:
                   </span>
-                  <a href="/nl/tags/.net-10/"
+                  <a href="/tags/.net-10/"
                     class="inline-flex items-center rounded-full px-2.5 py-1 text-sm font-medium transition-all duration-200 bg-muted/50 text-muted-foreground hover:bg-muted hover:text-foreground">
                     .NET 10
                   </a>
-                  <a href="/nl/tags/techmeet/"
+                  <a href="/tags/techmeet/"
                     class="inline-flex items-center rounded-full px-2.5 py-1 text-sm font-medium transition-all duration-200 bg-muted/50 text-muted-foreground hover:bg-muted hover:text-foreground">
                     Tech&amp;Meet
                   </a>
@@ -848,11 +845,11 @@ De spreker was Kevin DeRudder, een bekende naam in de Belgische .NET-community. 
 
   
   <article class="prose prose-neutral dark:prose-invert mb-12 max-w-none">
-    <p>Op 18 november 2025 woonde ik de sessie <strong>.NET 10 Demystified</strong> bij, georganiseerd op de Howest-campus in Brugge. Het was een eenmalige avondsessie van twee uur, bedoeld voor developers en studenten die wilden begrijpen wat de nieuwste versie van het .NET-platform nu eigenlijk verandert en wat dat in de praktijk betekent.</p>
-<p>De spreker was <strong>Kevin DeRudder</strong>, een bekende naam in de Belgische .NET-community. Hij is fullstack webdeveloper met een focus op <strong>ASP.NET</strong> en werkt als trainer en coach. Daarnaast is hij een van de organisatoren achter <strong>Techorama</strong>, een van de grootste developerconferenties van België en Nederland. Hij spreekt ook regelmatig op internationale conferenties zoals <strong>NDC</strong>. Je merkt snel dat hij niet alleen veel technische kennis heeft, maar ook goed weet hoe hij die helder moet uitleggen.</p>
-<p>De inhoud van de sessie draaide rond de belangrijkste nieuwigheden in <strong>.NET 10</strong>: verbeteringen in C#, updates in de runtime en bibliotheken, tooling-verbeteringen en betere ondersteuning voor cloud-native toepassingen. Kevin wilde duidelijk de hype van de essentie scheiden, en dat lukte ook. De sessie was technisch, maar bleef goed te volgen, zelfs als je .NET niet dagelijks gebruikt.</p>
-<p>Wat me bijbleef, was de nadruk op praktische toepasbaarheid. Kevin illustreerde elk punt met voorbeelden die aansluiten bij realistische projecten, zoals enterprise-applicaties, microservices en AI-integraties in .NET. Dat maakt echt een verschil tegenover een droge opsomming van changelogs. Je gaat naar huis met inzichten die je de volgende dag al kunt gebruiken.</p>
-<p>De formule van een korte, gerichte avondsessie werkt goed. Twee uur is genoeg om een topic grondig te verkennen zonder overspoeld te raken, en de locatie op de eigen campus verlaagt de drempel. Ik zou deze sessie aanraden aan iedereen die al met .NET werkt of dat binnenkort wil doen. Zelf zou ik een volgende editie zeker opnieuw bijwonen.</p>
+    <p>On November 18, 2025, I attended the <strong>.NET 10 Demystified</strong> session, hosted on the Howest campus in Bruges. It was a one-off two-hour evening session for developers and students who wanted to understand what the newest version of the .NET platform actually changes and what that means in practice.</p>
+<p>The speaker was <strong>Kevin DeRudder</strong>, a familiar name in the Belgian .NET community. He is a full-stack web developer with a focus on <strong>ASP.NET</strong> and works as a trainer and coach. He is also one of the organizers behind <strong>Techorama</strong>, one of the largest developer conferences in Belgium and the Netherlands. He also speaks regularly at international conferences such as <strong>NDC</strong>. It quickly becomes clear that he not only has a lot of technical knowledge, but also knows how to explain it clearly.</p>
+<p>The session focused on the most important new features in <strong>.NET 10</strong>: improvements in C#, updates to the runtime and libraries, tooling improvements, and better support for cloud-native applications. Kevin clearly wanted to separate the hype from the essentials, and he succeeded. The session was technical, but still easy to follow, even if you do not work with .NET every day.</p>
+<p>What stayed with me most was the emphasis on practical applicability. Kevin illustrated each point with examples that fit realistic projects, such as enterprise applications, microservices, and AI integrations in .NET. That makes a real difference compared with a dry list of changelogs. You leave with insights you can use the next day.</p>
+<p>The format of a short, focused evening session works well. Two hours is enough to explore a topic in depth without getting overwhelmed, and the location on the home campus lowers the barrier to attend. I would recommend this session to anyone who already works with .NET or plans to do so soon. I would definitely attend a future edition again myself.</p>
 
   </article>
 
@@ -888,7 +885,7 @@ De spreker was Kevin DeRudder, een bekende naam in de Belgische .NET-community. 
       <div class="nav-item">
         
           <a
-            href="/nl/posts/hack-the-future-2025-aquatopia/"
+            href="/posts/aquatopia/"
             class="group bg-card border-border hover:bg-primary/5 hover:border-primary/20 focus:ring-primary/20 flex min-h-[140px] flex-col justify-between rounded-xl border p-6 transition-all duration-300 ease-out hover:-translate-y-1 hover:scale-[1.02] hover:shadow-lg focus:ring-2 focus:outline-none"
           >
             <div>
@@ -914,7 +911,7 @@ De spreker was Kevin DeRudder, een bekende naam in de Belgische .NET-community. 
 </svg>
 
               <time datetime="2025-11-12">
-                12-11-25
+                11/12/25
               </time>
             </div>
           </a>
@@ -925,7 +922,7 @@ De spreker was Kevin DeRudder, een bekende naam in de Belgische .NET-community. 
       <div class="nav-item">
         
           <a
-            href="/nl/posts/vibe-coding-hackathon/"
+            href="/posts/lovable/"
             class="group bg-card border-border hover:bg-primary/5 hover:border-primary/20 focus:ring-primary/20 flex min-h-[140px] flex-col justify-between rounded-xl border p-6 transition-all duration-300 ease-out hover:-translate-y-1 hover:scale-[1.02] hover:shadow-lg focus:ring-2 focus:outline-none"
           >
             <div>
@@ -947,7 +944,7 @@ De spreker was Kevin DeRudder, een bekende naam in de Belgische .NET-community. 
 
             <div class="text-muted-foreground mt-auto flex items-center justify-end gap-2 text-xs">
               <time datetime="2026-03-10">
-                10-03-26
+                3/10/26
               </time>
               <svg class="h-3 w-3" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
   <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
@@ -987,7 +984,7 @@ De spreker was Kevin DeRudder, een bekende naam in de Belgische .NET-community. 
     <div class="grid w-full grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-3">
       
         <article class="group">
-          <a href="/nl/posts/cross-platform-app-development-with-flutter/" class="block">
+          <a href="/posts/flutter/" class="block">
             <div
               class="bg-card border-border hover:bg-primary/5 hover:border-primary/20 focus:ring-primary/20 flex min-h-[120px] items-center rounded-xl border p-5 transition-all duration-300 ease-out hover:-translate-y-1 hover:scale-[1.02] hover:shadow-lg focus:ring-2 focus:outline-none"
             >
@@ -1001,7 +998,7 @@ De spreker was Kevin DeRudder, een bekende naam in de Belgische .NET-community. 
         </article>
       
         <article class="group">
-          <a href="/nl/posts/open-minds-open-models-exploring-the-open-source-ai-ecosystem/" class="block">
+          <a href="/posts/hugging-face/" class="block">
             <div
               class="bg-card border-border hover:bg-primary/5 hover:border-primary/20 focus:ring-primary/20 flex min-h-[120px] items-center rounded-xl border p-5 transition-all duration-300 ease-out hover:-translate-y-1 hover:scale-[1.02] hover:shadow-lg focus:ring-2 focus:outline-none"
             >
@@ -1040,17 +1037,17 @@ De spreker was Kevin DeRudder, een bekende naam in de Belgische .NET-community. 
             
           
           <a
-            href="/nl/about/"
+            href="/about/"
             
             class="nav-link hover:text-primary hover:bg-primary/10 text-muted-foreground flex items-center gap-2 rounded-lg px-4 py-2 text-sm font-medium transition-all duration-300 hover:scale-105"
           >
             
-              <svg class="h-5 w-5" aria-label="Over mij" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <svg class="h-5 w-5" aria-label="About" fill="none" stroke="currentColor" viewBox="0 0 24 24">
   <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" />
 </svg>
 
             
-            <span>Over mij</span>
+            <span>About</span>
           </a>
         
           
@@ -1061,16 +1058,16 @@ De spreker was Kevin DeRudder, een bekende naam in de Belgische .NET-community. 
             
           
           <a
-            href="/nl/resume/"
+            href="/resume/"
             
             class="nav-link hover:text-primary hover:bg-primary/10 text-muted-foreground flex items-center gap-2 rounded-lg px-4 py-2 text-sm font-medium transition-all duration-300 hover:scale-105"
           >
             
-              <svg class="h-5 w-5" aria-label="cv" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <svg class="h-5 w-5" aria-label="Resume" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
   <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
 </svg>
             
-            <span>cv</span>
+            <span>Resume</span>
           </a>
         
       </div>
@@ -1149,11 +1146,11 @@ De spreker was Kevin DeRudder, een bekende naam in de Belgische .NET-community. 
             href="mailto:inez.stroobandt@outlook.com"
             
             class="text-muted-foreground hover:text-primary focus:ring-primary/20 rounded-lg p-1 transition-all duration-300 ease-out hover:scale-110 focus:ring-2 focus:outline-none"
-            title="E-mail"
-            aria-label="E-mail"
+            title="Email"
+            aria-label="Email"
           >
             
-              <svg class="h-6 w-6" aria-label="E-mail" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <svg class="h-6 w-6" aria-label="Email" fill="none" stroke="currentColor" viewBox="0 0 24 24">
   <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
 </svg>
 
